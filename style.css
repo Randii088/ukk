@@ -1,0 +1,93 @@
+.hero {
+  position: relative;
+  background-image: url('img/SIPAS.png');
+  background-position: center;
+  height: 650px;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  width: 100%;
+}
+
+nav {
+  justify-content: end !important;
+}
+
+.hitam {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.hero p {
+  z-index: 2;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+a  {
+  z-index: 2;
+}
+
+.btn-primary :hover {
+  z-index: 2;
+  background-color: #0dcaf0;
+  border: none;
+  color: #ffffff;
+}
+
+.card-body {
+  flex-direction: column;
+  justify-content: space-between;
+  height: min-content;
+}
+
+.card-img-top {
+  height: 200px;
+  
+  }
+.card-body {
+  height: 200px;
+}  
+
+.button-hero:hover {
+  background-color: white;
+  color: #0d6efd;
+  border: none;
+}
+.btn-card:hover {
+  background-color: white;
+  color: #0d6efd;
+  border: none;
+}
+.card-body{
+  border-radius: 10px;
+}
+.navbar-brand {
+  color: white !important;
+}
+#kategori {
+  padding-top: 80px;
+  padding-bottom: 80px;
+
+}
+  .tentang p {
+    text-align: justify;
+  }
